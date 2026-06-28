@@ -1,0 +1,26 @@
+ul li{
+    float: left;
+    list-style-type: none;
+    margin: 25px;
+}
+
+.demobutton{
+    height: 40px;
+    background-color: hsl(0, 100%, 68%);
+    width: 200px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+.image{
+    position: relative;
+    left: 1015px;
+    top: 150px;
+}
+
+.leftside{
+    position: relative;
+    bottom: 250px;
+    left: 300px;
+}
